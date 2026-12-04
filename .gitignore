@@ -21,5 +21,10 @@ package-lock.json
 !.vscode/extensions.json
 
 # Misc
-_sass/dist
+_sass/vendors
 assets/js/dist
+
+# Hidden system files
+*~
+.DS_Store
+Thumbs.db
